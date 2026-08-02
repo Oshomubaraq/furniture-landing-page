@@ -1,0 +1,322 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+@import url();
+:root{
+     --main-color: #e3e8e4;
+     --primary-color: #363636;
+     --main-font: sans-serif;
+     --span-color: rgb(255, 0, 0);
+}
+
+body{
+    color: white;
+    background-color: rgb(163, 158, 216);
+    font-family: sans-serif;
+}
+
+.logo{
+    font-size: 14px;
+
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: sans-serif;
+    padding: 10px;
+}
+
+nav ul li{
+    display: inline;
+    list-style-type: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--primary-color);
+    margin-right: 20px;
+}
+nav li a:hover{
+    border-bottom: 2px solid red;
+    padding-bottom: 10px;
+}
+
+.btn{
+    border-radius: 100px;
+    padding: 10px 30px;
+    cursor: pointer;
+    font-weight: bold;
+     border: 2px solid var(--primary-color);
+}
+.btn-fill{
+    background-color: black;
+    color: #fff
+    
+}
+
+.btn-outline{
+    background: transparent;
+    margin-left: 20px ;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh;
+}
+
+.content-container{
+    margin-left: 5rem;
+}
+
+.img-container{
+    background-image: url(images/studio-chair.png);
+}
+.main-heading{
+    font-size: 5rem;
+    font-family: sans-serif;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+.main-heading span{
+    color: var(--span-color);
+}
+
+.primary-heading{
+    max-width: 500px;
+    font-family: sans-serif;
+    line-height: 25px;
+    margin-bottom: 2rem;
+}
+
+.img-container{
+    width: 500px;
+    height: 500px;
+    background-color: var(--main-color);
+    border-radius: 100%;
+    text-align: center;
+}
+
+.img-container img{
+    margin-top: -50px;
+    background-image: url(images/studio-chair.png);
+}
+.popularity{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.popularity div{
+    margin-right: 5rem;
+}
+
+.popularity div h1{
+    color: var(--primary-color);
+    font-family: sans-serif;
+    text-align: center;
+    font-weight: 5rem;
+}
+.popularity div p{
+    color: var(--primary-color);
+    font-family: sans-serif;
+}
+
+.products-heading{
+    display: flex;
+    justify-content: space-around;
+    font-size: 4rem;
+    margin: 40px 5px 0px 10px;
+}
+
+.products{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.product{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    
+}
+
+.product .product-img-layer{
+    background: var(--main-color);
+    padding: 20px;
+    border-top-left-radius: 200px;
+    border-top-right-radius: 200px;
+}
+
+.product .product-img-layer .img{
+    width: 200px;
+    height: 200px;
+}
+ .product .product-img-layer .img-1{
+    background-image: url(images/chair-with-cat.png);
+    background-size: cover;
+    background-position: center;
+ }
+
+ .product .product-img-layer .img-2{
+    background-image: url(images/studio-chair.png);
+    background-size: cover;
+    background-position: center;
+ }
+
+ .product .product-img-layer .img-3{
+    background-image: url(images/executive-chair.jpg.jpeg);
+    background-size: cover;
+    background-position: center;
+ }
+
+
+.product-content{
+    background-color: var(--primary-color);
+    padding: 25px;
+    text-align: center;
+    color: #fff;
+}
+
+.btn-container-2{
+    text-align: center;
+    margin: 30px 0px;
+}
+
+.btn-container-2 button{
+    background: transparent;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.why-us{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.why-us .img-layer{
+    width: 500px;
+    height: 500px;
+    background-color: var(--main-color);
+    border-radius: 100%;
+    background-image: url(images/chair-with-cat.png);
+}
+ 
+.why-us .cards{
+    display: grid;
+     grid-template-columns: 2fr 2fr;
+}
+
+.card{
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    margin-block-start: 40px;
+    border-radius: 5px;
+}
+
+.card.card-fill{
+    background: #e3e8e4;
+    position: relative;
+}
+
+.card.card.card-fill .star{
+    width: 10px;
+    height: 10px;
+    background-color: var(--span-color);
+    border-radius: 100%;
+    padding: 15px;
+    position: absolute;
+    top:-15px;
+    left:-10px;
+    display: flex;
+    justify-content: center;
+    font-size: 17px;
+    align-items: center;
+    color: #fff;
+}
+
+.card h1{
+    color: #000;
+    font-size: 17px;
+    font-family: sans-serif;
+    margin-bottom: 5px;
+}
+
+.card p{
+    color: #888;
+    font-size: 14px;
+    font-family: sans-serif;
+}
+
+.features{
+    display: flex;
+    justify-content: center;
+    margin-top: 4rem;
+}
+
+.features .cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+footer{
+    background-color: var(--primary-color);
+    color: #fff;
+    text-align: center;
+    padding: 40px;
+    margin-top: 40px;
+    display: flex;
+   justify-content: space-around;
+   
+   }
+
+   .logo-container h1{
+    font-family: sans-serif;
+    margin-top: 20px;
+    text-align: left;
+   }
+
+.logo-container p{
+     font-family: sans-serif;
+     margin-top: 20px;
+     max-width: 400px;
+     text-align: left;
+}
+
+
+.about{
+    display: flex;
+}
+.about .container{
+    margin-left: 50px;
+    
+}
+
+.about .container h1{
+    font-family: sans-serif;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.about .container p{
+    font-family: sans-serif;
+    margin:20px;
+    text-align: left;
+}
